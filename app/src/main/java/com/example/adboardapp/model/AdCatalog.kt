@@ -46,38 +46,6 @@ private val cityNames = mapOf(
     "ivano-frankivsk" to ("Івано-Франківськ" to "Ivano-Frankivsk")
 )
 
-// Pairs of old Ukrainian values and the new keys, used by the Room migration
-val legacyCategoryKeys = mapOf(
-    "Ноутбуки" to "laptops",
-    "Смартфони" to "smartphones",
-    "Планшети" to "tablets",
-    "Аксесуари" to "accessories",
-    "Одяг" to "clothing",
-    "Взуття" to "shoes",
-    "Годинники" to "watches",
-    "Меблі" to "furniture",
-    "Декор" to "decor",
-    "Кухня" to "kitchen",
-    "Краса" to "beauty",
-    "Парфуми" to "fragrances",
-    "Продукти" to "groceries",
-    "Спорт" to "sports",
-    "Окуляри" to "sunglasses",
-    "Сумки" to "bags",
-    "Сукні" to "dresses"
-)
-
-val legacyCityKeys = mapOf(
-    "Київ" to "kyiv",
-    "Одеса" to "odesa",
-    "Львів" to "lviv",
-    "Дніпро" to "dnipro",
-    "Харків" to "kharkiv",
-    "Вінниця" to "vinnytsia",
-    "Запоріжжя" to "zaporizhzhia",
-    "Івано-Франківськ" to "ivano-frankivsk"
-)
-
 // Display name of a category key, falls back to the raw value
 fun categoryName(key: String, language: String): String {
     val names = categoryNames[key] ?: return key
